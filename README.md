@@ -1,6 +1,6 @@
 # MHW Duration-Class Phytoplankton Phenology — North Pacific (2003–2024)
 
-Analysis code associated with a manuscript submitted to *Nature Communications*.
+Analysis code associated with a manuscript submitted to *Environmental Research Letters*.
 
 ---
 
